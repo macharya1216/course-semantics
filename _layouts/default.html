@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title }} - {{ site.title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+</head>
+<body>
+    <nav style="background: #159957; padding: 1em; text-align: center;">
+        <a href="{{ '/' | relative_url }}" style="color: white; margin: 0 1em;">Home</a>
+        <a href="{{ '/abstract' | relative_url }}" style="color: white; margin: 0 1em;">Abstract</a>
+        <a href="{{ '/cooperation-language-symbols' | relative_url }}" style="color: white; margin: 0 1em;">Cooperation</a>
+        <a href="{{ '/words-as-symbols' | relative_url }}" style="color: white; margin: 0 1em;">Symbols</a>
+        <a href="{{ '/words-characteristics' | relative_url }}" style="color: white; margin: 0 1em;">Characteristics</a>
+    </nav>
+    
+    <main>
+        {{ content }}
+    </main>
+</body>
+</html>
